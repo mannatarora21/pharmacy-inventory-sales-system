@@ -77,3 +77,14 @@ def view_sales():
         print(f"{s[4]}  {s[1]:<15} Qty: {s[2]:<5} Amount: Rs.{s[3]:.2f}")
         total = total + s[3]
     print(f"\nTotal Revenue: Rs.{total:.2f}")
+
+# Run this file alone to test Module 2: python3 module2_inventory_sales.py
+if __name__ == "__main__":
+    from module1_medicine import load_sample_data
+    print("===== Testing Module 2: Inventory and Sales =====")
+    load_sample_data()
+    view_stock()
+    purchase()
+    sell()
+    view_stock()
+    view_sales()

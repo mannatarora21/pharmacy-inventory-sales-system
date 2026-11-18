@@ -47,3 +47,11 @@ def load_data():
                     print(f"Warning: skipped bad line {line_no} in {SALES_FILE}")
     except FileNotFoundError:
         open(SALES_FILE, "w").close()
+
+# Run this file alone to test Module 3: python3 module3_file_manager.py
+if __name__ == "__main__":
+    print("===== Testing Module 3: File Management =====")
+    load_data()
+    print(f"Loaded {len(medicines)} medicines and {len(sales)} sales from files.")
+    save_data()
+    print(f"Data saved to {INVENTORY_FILE} and {SALES_FILE}.")

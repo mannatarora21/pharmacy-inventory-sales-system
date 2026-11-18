@@ -77,3 +77,10 @@ def show_report():
         with open(REPORT_FILE, "w") as f:
             f.write("\n".join(lines) + "\n")
         print(f"Report saved to {REPORT_FILE}")
+
+# Run this file alone to test Module 4: python3 module4_analysis.py
+if __name__ == "__main__":
+    from module3_file_manager import load_data
+    print("===== Testing Module 4: Sales Analysis and Reports =====")
+    load_data()
+    show_report()

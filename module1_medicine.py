@@ -100,3 +100,12 @@ def load_sample_data():
         medicines[med.med_id] = med
         stock[med.med_id] = quantities[i]
         categories.add(med.category)
+
+# Run this file alone to test Module 1: python3 module1_medicine.py
+if __name__ == "__main__":
+    print("===== Testing Module 1: Medicine Management =====")
+    load_sample_data()
+    view_medicines()
+    view_storage()
+    add_medicine()
+    view_medicines()

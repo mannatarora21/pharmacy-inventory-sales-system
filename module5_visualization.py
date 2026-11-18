@@ -29,3 +29,10 @@ def make_charts():
     plt.savefig("category_sales.png")
     plt.close()
     print("Charts saved: medicine_sales.png, category_sales.png")
+
+# Run this file alone to test Module 5: python3 module5_visualization.py
+if __name__ == "__main__":
+    from module3_file_manager import load_data
+    print("===== Testing Module 5: Visualization =====")
+    load_data()
+    make_charts()
