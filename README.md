@@ -1,7 +1,6 @@
 # Pharmacy Inventory and Sales Management System
 
 PCS154 Python project (Problem ID 6), Section N.
-Team: Prayag Giri Goswami, Nitin Kumar Sahu, Suryansh Singh, Mannat Arora.
 
 A menu-driven Python program to manage a small pharmacy: medicines, stock, sales, bills,
 low-stock and expiry warnings, a summary report and Matplotlib charts. Data is saved in text files.
