@@ -5,6 +5,10 @@ PCS154 Python project (Problem ID 6), Section N.
 A menu-driven Python program to manage a small pharmacy: medicines, stock, sales, bills,
 low-stock and expiry warnings, a summary report and Matplotlib charts. Data is saved in text files.
 
+![A bill, the summary report and a chart from the program](docs/sample.png)
+
+The picture uses made-up sales.
+
 ## Run
 
 ```
