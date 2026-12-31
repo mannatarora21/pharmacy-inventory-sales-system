@@ -24,4 +24,3 @@ python main.py
 | module5_visualization.py | Bar and pie charts saved as PNG |
 | data.py | Shared data and constants |
 | utils.py | Custom exceptions and input checks |
-| phase2/pharmacy.py | Earlier single-file version (Phase 2) |
